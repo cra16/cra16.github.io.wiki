@@ -54,3 +54,13 @@ git config --global user.email <email>
 git config --global alias.<alias-name> <git-command>
 ```
 특정 Git 명령어 `<git-command>`의 별명을 설정합니다. 별명 이름은 `<alias-name>`이 됩니다.
+
+```shell
+git config --system core.editor <editor>
+```
+Git에서 사용하는 텍스트 에디터를 지정합니다.
+
+```shell
+git config --global --edit
+```
+Git 전역 설정 파일을 텍스트 에디터에서 열고 직접 편집합니다.
