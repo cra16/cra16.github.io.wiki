@@ -50,3 +50,7 @@ git config --global user.email <email>
 ```
 사용자의 이메일 주소를 `<email>`로 설정합니다.
 
+```shell
+git config --global alias.<alias-name> <git-command>
+```
+특정 Git 명령어 `<git-command>`의 별명을 설정합니다. 별명 이름은 `<alias-name>`이 됩니다.
